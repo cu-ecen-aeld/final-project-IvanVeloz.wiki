@@ -65,13 +65,10 @@ New content includes the use of the external libraries for this project (LIRC, O
 The author will leverage their previous semester coursework, specifically the Yocto assignments.
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Yocto Repository will be hosted at [ac-cloudifier-yocto](https://github.com/IvanVeloz/ac-cloudifier-yocto).
+Application code will be hosted in a repository at [ac-cloudifier](https://github.com/IvanVeloz/ac-cloudifier).
+Proof of concept code (to be run in Raspbian) will be hosted in a repository at [ac-cloudifier-demos](https://github.com/IvanVeloz/ac-cloudifier-demos).
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
