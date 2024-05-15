@@ -1,18 +1,58 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+The Aircon Cloudifier converts a regular window air conditioning unit into a smart air conditioner with remote control via MQTT messages. This can be later integrated into a smart home hub such as Home Assistant.
+
+Such a device of this type does not exist for window air conditioners (ACs), however some exist in the market for mini-split air conditioner systems. These devices work by simulating the remote control of the AC unit. The author believes the reason why it is limited to mini-split ACs is implementation complexity and market size.
+
+## Motivation
+The motivation for the author is primarily personal, and is about reducing e-waste. These window units have very low resale value and are usually thrown away, sometimes in a functional state. The author does not want to contribute to this problem. 
+
+However, there is possibly a niche market for a commercial product with this functionality. The author has noticed that, on older American cities such as New York and Philadelphia, older luxury residential, office and institutional buildings are often not retrofitted with central AC. The tenants install window ACs instead. 
+
+On these mid- and high-rise buildings, the AC units are installed on the top part of the window as to not block the view. They need custom brackets to be fitted to the window by a professional installer. The author believes the installation in these cases is often more expensive than the AC unit being installed. Thus, there exists a strong economic incentive to keep the existing AC units.
+
+## Hardware overview
+### Reasoning
+To understand the reasons behind the hardware, some context is needed on how the remote control works on window units versus mini-split units. On a mini-split system, the remote control typically has an LCD screen and an microcontroller unit (MCU). The MCU is responsible for storing the configuration of the system (i.e. temperature set point, fan speed, etc.). When the user pushes a button, the MCU inside the remote updates the state and sends the entire state to the AC unit. This makes mini-splits very easy to control, as there is no need to know the current state of the AC unit to control it. One can simply overwrite it
+
+On the other hand, window units have simple remotes with no LCD screen. When a button is pressed, the remote sends that event to the AC unit. The AC unit's MCU keeps the state, not the remote's MCU. It is impossible for the remote to know the state of the air conditioner. The only way to know the state of the air conditioner is visual, by looking at its control panel. This makes it more complicated to automate.
+
+For the window AC unit used in this project, the control panel looks like the image below. 
+
+![Photo of the window AC unit's control panel. At the top, a two digit 7-segment display with green digits on a black background. Below it, three buttons, labeled "FAN", "MODE", and "DELAY". Below them, three columns of LEDs corresponding to the buttons. The column for fan is labeled "AUTO", "HIGH", "MED", "LOW". The column for mode is labeled "COOL", "FAN", "ECO". The column for delay is labeled "ON", "OFF". Below them, a row of buttons, labeled "-", "FILTER", "+". Below them, an LED. Below it, a power button.](https://github.com/cu-ecen-aeld/final-project-IvanVeloz/blob/main/docs/AC-control-panel.jpeg?raw=true)
+
+
+### Diagram
+![Block diagram of the system. Shows a Raspberry Pi Zero 2 W at the center. To the right, an infrared LED is attached to the Pi. To the right of the LED, an air conditioner unit is shown. Connected to the Pi at the left are an infrared camera module and a humidity and temperature sensor. The sensor is a stretch goal. A cloud at the top is captioned "MQTT broker", and is connected with arrows to the Pi.](https://github.com/cu-ecen-aeld/final-project-IvanVeloz/blob/main/docs/System-block-diagram.png?raw=true)
+
+### Overview
+A Raspberry Pi Zero 2 W is at the center of the project. This single board computer is the target device for the project. The main input to this computer is a camera module.
+
+To obtain the state of the window AC unit, we opted for a camera module and machine vision. The camera module is pointed at the AC unit's control panel. Image correction is performed, and then optical character recognition is performed on the AC's temperature display. The brightness is checked on the LEDs to determine if they are on or not. This information is then stored in the device.
+
+The single board computer controls the infrared LED with its GPIO. It was determined that the original remote uses NEC encoding modulated over a 36 or 38kHz carrier (the exact value could not be determined due to lacking the appropriate equipment, but either were found to work). The carrier modulation is being performed by the Raspberry Pi itself. A MOSFET was required to drive the amount of current needed for the LED.
+
+As a stretch goal, adding a DH11 temperature and relative humidity sensor is desired.
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+Yocto was selected for its better handling of dependencies and for its `meta-raspberrypi` layer which can be configured to include the drivers that will be required.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+The hardware platform to be used is a Raspberry Pi Zero 2 W. For Yocto, this means adding the following layers
+* `meta-raspberrypi`
+* `meta-openembedded`
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+At a minimum, it will require the following drivers:
+* `lirc`, part of the [LIRC project](https://lirc.org) (Linux Infrared Remote Control).
+* `pi-gpio`, part of the [Raspberry Pi board support package](https://github.com/agherzan/meta-raspberrypi).
+* `ov5647_mipi`, part of the [Raspberry Pi board support package](https://github.com/agherzan/meta-raspberrypi).
+
+The hardware was sourced by myself. Care was taken to make sure most of it was available locally or with fast delivery, and that is the author's recommendation for academic projects.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+We will use open source libraries to shorten development time, namely:
+* `lirc-client` library, part of the [LIRC project](https://lirc.org).
+* `opencv2`, part of the [OpenCV project](https://docs.opencv.org/4.x/d1/dfb/intro.html).
+* `mosquitto` of [Mosquitto](https://mosquitto.org), part of the Eclipse Foundation.
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
