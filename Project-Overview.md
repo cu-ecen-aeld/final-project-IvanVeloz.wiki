@@ -71,5 +71,4 @@ Application code will be hosted in a repository at [ac-cloudifier](https://githu
 Proof of concept code (to be run in Raspbian) will be hosted in a repository at [ac-cloudifier-demos](https://github.com/IvanVeloz/ac-cloudifier-demos).
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
-
+See the schedule page [here](https://github.com/users/IvanVeloz/projects/1/views/1).
