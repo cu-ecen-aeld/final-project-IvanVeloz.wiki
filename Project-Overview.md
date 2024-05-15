@@ -4,7 +4,7 @@ The Aircon Cloudifier converts a regular window air conditioning unit into a sma
 Such a device of this type does not exist for window air conditioners (ACs), however some exist in the market for mini-split air conditioner systems. These devices work by simulating the remote control of the AC unit. The author believes the reason why it is limited to mini-split ACs is implementation complexity and market size.
 
 ## Motivation
-The motivation for the author is primarily personal, and is about reducing e-waste. These window units have very low resale value and are usually thrown away, sometimes in a functional state. The author does not want to contribute to this problem. 
+The motivation for the author is primarily personal, and is about reducing e-waste. These window units have very low resale value in developed economies and are usually thrown away, sometimes in a functional state. The author does not want to contribute to this problem. 
 
 However, there is possibly a niche market for a commercial product with this functionality. The author has noticed that, on older American cities such as New York and Philadelphia, older luxury residential, office and institutional buildings are often not retrofitted with central AC. The tenants install window ACs instead. 
 
