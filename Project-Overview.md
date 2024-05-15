@@ -50,18 +50,19 @@ The hardware was sourced by myself. Care was taken to make sure most of it was a
 
 # Open Source Projects Used
 We will use open source libraries to shorten development time, namely:
-* `lirc-client` library, part of the [LIRC project](https://lirc.org).
-* `opencv2`, part of the [OpenCV project](https://docs.opencv.org/4.x/d1/dfb/intro.html).
-* `mosquitto` of [Mosquitto](https://mosquitto.org), part of the Eclipse Foundation.
+* `lirc-client` library, part of the [LIRC project](https://lirc.org), for infrared communication in C.
+* `opencv2`, part of the [OpenCV project](https://docs.opencv.org/4.x/d1/dfb/intro.html), for machine vision C and/or C++.
+* `mosquitto` of [Mosquitto](https://mosquitto.org), part of the Eclipse Foundation, for MQTT communication in C.
+* `wiringpi` or [WiringPi](https://github.com/WiringPi/WiringPi), for GPIO control in C.
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+We previously discussed how to set up a Yocto layer, installing Yocto packages, using `menuconfig`, Linux and POSIX APIs such as `pthread` and file handling.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+New content includes the use of the external libraries for this project (LIRC, OpenCV and WiringPi), and the customization of in-tree kernel drivers.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+The author will leverage their previous semester coursework, specifically the Yocto assignments.
 
 # Source Code Organization
 TBD: Modify the content below:
@@ -71,11 +72,6 @@ Buildroot or Yocto Repository will be hosted at [TBD]
 ApplicationX code will be hosted in in a repository at [TBD]
 
 We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-## Team project members:
-TBD: list members. List high level role in the project for each member
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
