@@ -63,6 +63,8 @@ New content includes the use of the external libraries for this project (LIRC, O
 
 # Shared Material
 The author will leverage their previous semester coursework, specifically the Yocto assignments.
+The following resources were used as a reference for this project:
+* [Reading an IR Remote on a Raspberry Pi with LIRC](https://shallowsky.com/blog/hardware/raspberry-pi-ir-remote.html), by ShallowSky.
 
 # Source Code Organization
 
