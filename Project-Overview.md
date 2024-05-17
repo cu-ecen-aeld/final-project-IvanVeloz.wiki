@@ -55,6 +55,9 @@ We will use open source libraries to shorten development time, namely:
 * `mosquitto` of [Mosquitto](https://mosquitto.org), part of the Eclipse Foundation, for MQTT communication in C.
 * `wiringpi` or [WiringPi](https://github.com/WiringPi/WiringPi), for GPIO control in C.
 
+We also used (and properly licensed) source code from:
+* [Libcamera-OpenCV-RPi-Bullseye-64OS](https://github.com/Qengineering/Libcamera-OpenCV-RPi-Bullseye-64OS)
+
 # Previously Discussed Content
 We previously discussed how to set up a Yocto layer, installing Yocto packages, using `menuconfig`, Linux and POSIX APIs such as `pthread` and file handling.
 
