@@ -75,5 +75,13 @@ Yocto Repository will be hosted at [ac-cloudifier-yocto](https://github.com/Ivan
 Application code will be hosted in a repository at [ac-cloudifier](https://github.com/IvanVeloz/ac-cloudifier).
 Proof of concept code (to be run in Raspbian) will be hosted in a repository at [ac-cloudifier-demos](https://github.com/IvanVeloz/ac-cloudifier-demos).
 
+An exhaustive list of the repositories is shown below:
+* [cu-ecen-aeld/final-project-IvanVeloz](https://github.com/cu-ecen-aeld/final-project-IvanVeloz) contains the Wiki.
+* [IvanVeloz/ac-cloudifier-prj](https://github.com/IvanVeloz/ac-cloudifier-prj) contains the project board.
+* [IvanVeloz/ac-cloudifier](https://github.com/IvanVeloz/ac-cloudifier) contains the application code. It targets Raspbian and/or the project's Yocto build.
+* [IvanVeloz/ac-cloudifier-yocto](https://github.com/IvanVeloz/ac-cloudifier-yocto) contains the Yocto build.
+* [IvanVeloz/ac-cloudifier-demo](https://github.com/IvanVeloz/ac-cloudifier-demo) contains code snippets to demonstrate the drivers and hardware work. It targets Raspbian and/or the project's Yocto build.
+  
+
 # Schedule Page
 See the schedule page [here](https://github.com/users/IvanVeloz/projects/1/views/1).
