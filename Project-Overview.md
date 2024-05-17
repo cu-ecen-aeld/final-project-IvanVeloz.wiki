@@ -52,8 +52,8 @@ The hardware was sourced by myself. Care was taken to make sure most of it was a
 We will use open source libraries to shorten development time, namely:
 * `lirc-client` library, part of the [LIRC project](https://lirc.org), for infrared communication in C.
 * `opencv2`, part of the [OpenCV project](https://docs.opencv.org/4.x/d1/dfb/intro.html), for machine vision C and/or C++.
-* `mosquitto` of [Mosquitto](https://mosquitto.org), part of the Eclipse Foundation, for MQTT communication in C.
-* `pigpiod` from [pigpio](https://abyz.me.uk/rpi/pigpio/), for GPIO control in C, rootless, through a daemon.
+* `mosquitto` of [Mosquitto](https://mosquitto.org), by the Eclipse Foundation, for MQTT communication in C.
+* `pigpiod` of, [pigpio](https://abyz.me.uk/rpi/pigpio/), for GPIO control in C, rootless, through a daemon.
 
 We also used (and properly licensed) source code from:
 * [Libcamera-OpenCV-RPi-Bullseye-64OS](https://github.com/Qengineering/Libcamera-OpenCV-RPi-Bullseye-64OS)
