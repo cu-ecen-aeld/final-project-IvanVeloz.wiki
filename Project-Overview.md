@@ -53,7 +53,7 @@ We will use open source libraries to shorten development time, namely:
 * `lirc-client` library, part of the [LIRC project](https://lirc.org), for infrared communication in C.
 * `opencv2`, part of the [OpenCV project](https://docs.opencv.org/4.x/d1/dfb/intro.html), for machine vision C and/or C++.
 * `mosquitto` of [Mosquitto](https://mosquitto.org), part of the Eclipse Foundation, for MQTT communication in C.
-* `wiringpi` or [WiringPi](https://github.com/WiringPi/WiringPi), for GPIO control in C.
+* `pigpiod` from [pigpio](https://abyz.me.uk/rpi/pigpio/), for GPIO control in C, rootless, through a daemon.
 
 We also used (and properly licensed) source code from:
 * [Libcamera-OpenCV-RPi-Bullseye-64OS](https://github.com/Qengineering/Libcamera-OpenCV-RPi-Bullseye-64OS)
@@ -62,7 +62,7 @@ We also used (and properly licensed) source code from:
 We previously discussed how to set up a Yocto layer, installing Yocto packages, using `menuconfig`, Linux and POSIX APIs such as `pthread` and file handling.
 
 # New Content
-New content includes the use of the external libraries for this project (LIRC, OpenCV and WiringPi), and the customization of in-tree kernel drivers.
+New content includes the use of the external libraries for this project (LIRC, OpenCV and pigpio), and the customization of in-tree kernel drivers.
 
 # Shared Material
 The author will leverage their previous semester coursework, specifically the Yocto assignments.
