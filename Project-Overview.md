@@ -54,9 +54,9 @@ We will use open source libraries to shorten development time, namely:
 * `opencv2`, part of the [OpenCV project](https://docs.opencv.org/4.x/d1/dfb/intro.html), for machine vision C and/or C++.
 * `mosquitto` of [Mosquitto](https://mosquitto.org), by the Eclipse Foundation, for MQTT communication in C.
 * `pigpiod` of [pigpio](https://abyz.me.uk/rpi/pigpio/), for GPIO control in C, rootless, through a daemon.
-
-We also used (and properly licensed) source code from:
-* [Libcamera-OpenCV-RPi-Bullseye-64OS](https://github.com/Qengineering/Libcamera-OpenCV-RPi-Bullseye-64OS)
+* "[Raspberry Pi Zero W Case w/Camera](https://www.thingiverse.com/thing:2300226)", by Steve Thone, for the project's enclosure.
+* "[Raspberry Pi Zero W Case w/Camera rear panel with header cutout](https://www.thingiverse.com/thing:3349432)", by Alex Baruth, for the enclosure's backplate, providing access for the project's prototype circuit board.
+* [Libcamera-OpenCV-RPi-Bullseye-64OS](https://github.com/Qengineering/Libcamera-OpenCV-RPi-Bullseye-64OS), By Qengineering, for a GStreamer code snippet during Raspberry Pi OS testing.
 
 # Previously Discussed Content
 We previously discussed how to set up a Yocto layer, installing Yocto packages, using `menuconfig`, Linux and POSIX APIs such as `pthread` and file handling.
