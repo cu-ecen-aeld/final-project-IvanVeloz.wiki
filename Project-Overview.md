@@ -24,7 +24,7 @@ For the window AC unit used in this project, the control panel looks like the im
 ### Diagram
 ![Block diagram of the system. Shows a Raspberry Pi Zero 2 W at the center. To the right, an infrared LED is attached to the Pi. To the right of the LED, an air conditioner unit is shown. Connected to the Pi at the left are an infrared camera module and a humidity and temperature sensor. The sensor is a stretch goal. A cloud at the top is captioned "MQTT broker", and is connected with arrows to the Pi.](https://github.com/cu-ecen-aeld/final-project-IvanVeloz/blob/main/docs/System-block-diagram.png?raw=true)
 
-### Overview
+### Description
 A Raspberry Pi Zero 2 W is at the center of the project. This single board computer is the target device for the project. The main input to this computer is a camera module.
 
 To obtain the state of the window AC unit, we opted for a camera module and machine vision. The camera module is pointed at the AC unit's control panel. Image correction is performed, and then optical character recognition is performed on the AC's temperature display. The brightness is checked on the LEDs to determine if they are on or not. This information is then stored in the device.
@@ -74,6 +74,11 @@ The following resources were used as a reference for this project:
 Yocto Repository will be hosted at [ac-cloudifier-yocto](https://github.com/IvanVeloz/ac-cloudifier-yocto).
 Application code will be hosted in a repository at [ac-cloudifier](https://github.com/IvanVeloz/ac-cloudifier).
 Proof of concept code (to be run in Raspbian) will be hosted in a repository at [ac-cloudifier-demos](https://github.com/IvanVeloz/ac-cloudifier-demos).
+
+The function of the gadget is going to be divided between two programs, both hosted on the [ac-cloudifier](https://github.com/IvanVeloz/ac-cloudifier) repo:
+`acc-control` does the communication and logic for the gadget, including taking to the MQTT server, indicating status to the user via the LEDs, and transmitting infrared commands.
+`acc-machvis` will be exclusively dedicated to getting the air conditioner status from the camera image.
+These two programs communicate via a socket.
 
 An exhaustive list of the repositories is shown below:
 * [cu-ecen-aeld/final-project-IvanVeloz](https://github.com/cu-ecen-aeld/final-project-IvanVeloz) contains the Wiki.
