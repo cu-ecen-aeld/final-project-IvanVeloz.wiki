@@ -87,6 +87,8 @@ An exhaustive list of the repositories is shown below:
 * [IvanVeloz/ac-cloudifier-yocto](https://github.com/IvanVeloz/ac-cloudifier-yocto) contains the Yocto build.
 * [IvanVeloz/ac-cloudifier-demo](https://github.com/IvanVeloz/ac-cloudifier-demo) contains code snippets to demonstrate the drivers and hardware work. It targets Raspbian and/or the project's Yocto build.
   
+# Team Members
+This is a one person project.
 
 # Schedule Page
 See the schedule page [here](https://github.com/users/IvanVeloz/projects/1/views/1).
