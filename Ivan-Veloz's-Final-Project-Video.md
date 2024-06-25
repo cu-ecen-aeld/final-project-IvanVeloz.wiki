@@ -1,4 +1,5 @@
 # Overview
+This page provide's an overview of Ivan Veloz's contribution to the AESD Final Project.
 
 # Video Outline
 [Watch on YouTube](https://youtu.be/n60SO7nwQfw)
