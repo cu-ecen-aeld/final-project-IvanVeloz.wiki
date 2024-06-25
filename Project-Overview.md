@@ -44,7 +44,7 @@ The hardware platform to be used is a Raspberry Pi Zero 2 W. For Yocto, this mea
 At a minimum, it will require the following drivers:
 * `lirc`, part of the [LIRC project](https://lirc.org) (Linux Infrared Remote Control).
 * `pi-gpio`, part of the [Raspberry Pi board support package](https://github.com/agherzan/meta-raspberrypi).
-* `ov5647_mipi`, part of the [Raspberry Pi board support package](https://github.com/agherzan/meta-raspberrypi).
+* `libcamera`, part of the [Raspberry Pi board support package](https://github.com/agherzan/meta-raspberrypi).
 
 The hardware was sourced by myself. Care was taken to make sure most of it was available locally or with fast delivery, and that is the author's recommendation for academic projects.
 
