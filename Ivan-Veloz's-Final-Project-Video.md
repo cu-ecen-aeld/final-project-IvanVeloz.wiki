@@ -10,7 +10,7 @@ The video demonstrates:
 * Remotely changing air conditioner configuration, via MQTT messages
   - Turning on, waiting for response, then changing the rest of the AC configuration.
   - Simple change of temperature.
-  - Simple change of more.
+  - Simple change of mode.
   - Turning off.
 * Physical hardware 
   - Issuing IR commands.
