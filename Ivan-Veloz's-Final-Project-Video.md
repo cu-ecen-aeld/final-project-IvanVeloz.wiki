@@ -3,6 +3,7 @@ This page provide's an overview of Ivan Veloz's contribution to the AESD Final P
 
 # Video Outline
 [Watch on YouTube (full length)](https://youtu.be/i9ILep-RV1Y)
+
 [Watch on YouTube (overview and demo only)](https://youtu.be/n60SO7nwQfw)
 
 The video demonstrates:
