@@ -68,6 +68,9 @@ New content includes the use of the external libraries for this project (LIRC, O
 The author will leverage their previous semester coursework, specifically the Yocto assignments.
 The following resources were used as a reference for this project:
 * [Reading an IR Remote on a Raspberry Pi with LIRC](https://shallowsky.com/blog/hardware/raspberry-pi-ir-remote.html), by ShallowSky.
+* [How to Control the GPIO on a Raspberry Pi with an IR Remote](https://ozzmaker.com/how-to-control-the-gpio-on-a-raspberry-pi-with-an-ir-remote/)
+* [`pigpio_git.bb`](https://gist.github.com/dir-ableton/7ad9045e242165a9e4707c84e6df754b)
+*[How to work with Python applications and modules in Yocto Project](https://hub.mender.io/t/how-to-work-with-python-applications-and-modules-in-yocto-project/1135)
 
 # Source Code Organization
 
