@@ -78,10 +78,14 @@ Yocto Repository will be hosted at [ac-cloudifier-yocto](https://github.com/Ivan
 Application code will be hosted in a repository at [ac-cloudifier](https://github.com/IvanVeloz/ac-cloudifier).
 Proof of concept code (to be run in Raspbian) will be hosted in a repository at [ac-cloudifier-demos](https://github.com/IvanVeloz/ac-cloudifier-demos).
 
-The function of the gadget is going to be divided between two programs, both hosted on the [ac-cloudifier](https://github.com/IvanVeloz/ac-cloudifier) repo:
+The function of the gadget is going to be divided between three programs, all hosted on the [ac-cloudifier](https://github.com/IvanVeloz/ac-cloudifier) repo:
 `acc-control` does the communication and logic for the gadget, including taking to the MQTT server, indicating status to the user via the LEDs, and transmitting infrared commands.
 `acc-machvis` will be exclusively dedicated to getting the air conditioner status from the camera image.
-These two programs communicate via a socket.
+`acc-vid` records video from the camera. It is a very basic wrapper around Raspberry Pi Foundation's `libcamera-apps`.
+These `acc-control` and `acc-machvis` programs communicate via an UDP socket on port 64000. `acc-vid.sh` streams a raw H.264 stream on an UDP socket as well. Both use the a loopback address. 
+
+This modularity and IP communication has been invaluable in development and troubleshooting, because an application can be debugged on the development machine while the rest runs on the target hardware.
+
 
 An exhaustive list of the repositories is shown below:
 * [cu-ecen-aeld/final-project-IvanVeloz](https://github.com/cu-ecen-aeld/final-project-IvanVeloz) contains the Wiki.
@@ -89,7 +93,7 @@ An exhaustive list of the repositories is shown below:
 * [IvanVeloz/ac-cloudifier](https://github.com/IvanVeloz/ac-cloudifier) contains the application code. It targets Raspbian and/or the project's Yocto build.
 * [IvanVeloz/ac-cloudifier-yocto](https://github.com/IvanVeloz/ac-cloudifier-yocto) contains the Yocto build.
 * [IvanVeloz/ac-cloudifier-demo](https://github.com/IvanVeloz/ac-cloudifier-demo) contains code snippets to demonstrate the drivers and hardware work. It targets Raspbian and/or the project's Yocto build.
-  
+
 # Team Members
 This is a one person project.
 
